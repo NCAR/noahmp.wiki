@@ -1,1 +1,1 @@
-Welcome to the noahmp wiki!
+Welcome to the Noah-MP wiki!
