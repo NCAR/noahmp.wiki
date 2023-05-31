@@ -8,3 +8,4 @@ Welcome to the Noah-MP wiki!
 * [Noah-MP Users' Workshop](https://github.com/NCAR/noahmp/wiki/Users'-Workshop)
 
 **Community Forum and the Email List**
+[Sign Up Noah-MP Community Email List](https://groups.google.com/a/ucar.edu/g/noah-mp-community)
