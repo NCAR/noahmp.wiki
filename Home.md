@@ -10,3 +10,5 @@ Welcome to the Noah-MP wiki!
 **Community Forum and the Email List**
 
 * [Sign Up Noah-MP Community Email List](https://groups.google.com/a/ucar.edu/g/noah-mp-community)
+* [Noah-MP Forum](https://github.com/NCAR/noahmp/discussions)
+* [HRLDAS Forum](https://github.com/NCAR/hrldas/discussions)
