@@ -9,7 +9,7 @@ Welcome to the Noah-MP wiki!
 * [HRLDAS (High Resolution Land Data Assimilation System)/Noah-MP Community Model GitHub Repository](https://github.com/NCAR/hrldas)
 * [Noah-MP Tutorials](https://github.com/NCAR/noahmp/wiki/Tutorials)
 * [Noah-MP Users' Workshop](https://github.com/NCAR/noahmp/wiki/Users'-Workshop)
-* [Noah-MP Monthly Telecon Meeting]()
+* [Noah-MP Monthly Telecon](https://github.com/NCAR/noahmp/wiki/Noah-MP-Monthly-Telecon)
 
 **Community Forum**
 
