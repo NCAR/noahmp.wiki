@@ -2,6 +2,8 @@ Welcome to the Noah-MP wiki!
 
 **Useful Pages for Users and Contributors**
 
+* [Quickstart Guide for Noah-MP Users](https://github.com/NCAR/noahmp#noah-mp-github-structure)
+* [Quickstart Guide for Noah-MP Contributors](https://github.com/NCAR/noahmp#noah-mp-github-structure)
 * [Noah-MP Technical Documentation](http://dx.doi.org/10.5065/ew8g-yr95)
 * [Noah-MP Users' Home Page](https://ral.ucar.edu/model/noah-multiparameterization-land-surface-model-noah-mp-lsm)
 * [Noah-MP Tutorials](https://github.com/NCAR/noahmp/wiki/Tutorials)
