@@ -1,0 +1,1 @@
+Monthly from 2pm to 3pm on the last Wednesday (Mountain Time Zone)
