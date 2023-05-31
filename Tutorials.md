@@ -1,1 +1,1 @@
-[Noah-MP Tutorial Tutorial, May 25, 2023](https://github.com/NCAR/hrldas/tree/master/tutorial)
+[Noah-MP Tutorial, May 25, 2023](https://github.com/NCAR/hrldas/tree/master/tutorial)
