@@ -19,5 +19,5 @@ Welcome to the Noah-MP wiki!
 
 **Email List**
 
-* [Sign Up Noah-MP Community Email List](https://groups.google.com/a/ucar.edu/g/noah-mp-community)
+* [Sign Up Noah-MP Community Email List](https://groups.google.com/a/ucar.edu/g/noah-mp-community) for issues, meeting, and updates of the Noah-MP community group.
 
