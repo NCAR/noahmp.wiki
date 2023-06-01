@@ -19,5 +19,4 @@ Welcome to the Noah-MP wiki!
 
 **Email List**
 
-* [Sign Up Noah-MP Community Email List](https://groups.google.com/a/ucar.edu/g/noah-mp-community) for issues, meeting, and updates within the Noah-MP community group
-
+* If you would like to sign up for Noah-MP Community Email List, please contact Cenlin He ([cenlinhe@ucar.edu](mailto:cenlinhe@ucar.edu)) for issues, meeting, and updates within the Noah-MP community group. 
