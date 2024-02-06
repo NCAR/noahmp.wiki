@@ -1,1 +1,2 @@
 * [Noah-MP Tutorial, May 25, 2023](https://github.com/NCAR/hrldas/tree/master/tutorial)
+* [AMS 2024 Short Course: Noah-MP Land Surface Model Tutorial, January 27, 2024](https://ral.ucar.edu/events/2024/ams-2024-short-course-noah-mp-land-surface-model-tutorial)
