@@ -6,4 +6,4 @@ Noah-MP Workshop Group Photo In-Person
 
 * [2024 Noah-MP® International Annual Users' Workshop, June 3-4, 2024](https://ral.ucar.edu/events/2024/2024-noah-mpr-international-annual-users-workshop)
 
-* [2025 Advancing Land Modeling for Gulf Coast Resilience, August 14–15, 2025] (https://landmodelling.github.io/)
+* [2025 Advancing Land Modeling for Gulf Coast Resilience, August 14–15, 2025](https://landmodelling.github.io/)
